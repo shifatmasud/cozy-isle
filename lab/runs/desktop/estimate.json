@@ -5,25 +5,25 @@
   "gpuCostSource": "spec-based guess (profile.gpuPrior)",
   "cpuSource": "fallback CPU slowdown x4 (not calibrated)",
   "fps": {
-    "best": 50.5,
-    "likely": 16.7,
-    "worst": 5.2,
+    "best": 56.6,
+    "likely": 18.7,
+    "worst": 5.7,
     "capHz": 60
   },
   "frameMs": {
-    "best": 19.8,
-    "likely": 60,
-    "worst": 193.7,
+    "best": 17.7,
+    "likely": 53.6,
+    "worst": 175.8,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 6.8,
-    "gpuMsPerFrame": 60,
+    "cpuMsPerFrame": 7.5,
+    "gpuMsPerFrame": 53.6,
     "gpuParts": {
       "drawsMs": 1.2,
       "trianglesMs": 1.7,
-      "shadingMs": 57.14,
+      "shadingMs": 50.67,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 36,
+    "frames": 47,
     "windowSec": 19.2,
-    "cloudFps": 1.9,
+    "cloudFps": 2.4,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 723350,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 14.28,
-    "shadingCostPerPixel": 19.75,
-    "cloudGpuMsPerFrame": 1736.4,
-    "cloudMainMsPerFrame": 7.8
+    "shadingRefMpPerFrame": 12.67,
+    "shadingCostPerPixel": 17.51,
+    "cloudGpuMsPerFrame": 1323.4,
+    "cloudMainMsPerFrame": 8.4
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervm3lb7s",
     "coefficients": {
-      "msPerRefMP": 111.4607,
-      "msPerMTri": 421.875,
-      "msPerDraw": 0.0289,
-      "msPerUploadMB": 0.5859
+      "msPerRefMP": 95.3674,
+      "msPerMTri": 337.5,
+      "msPerDraw": 0.0234,
+      "msPerUploadMB": 0.5469
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-11-29T22:22:46.947Z"
+  "at": "2026-11-30T03:35:45.806Z"
 }
