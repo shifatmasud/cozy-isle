@@ -3,8 +3,8 @@
 **ESTIMATE, not measured on the device.** Estimated from a cloud run. Not measured on the device. Real FPS is only what the device itself shows.
 
 - Page: https://cozy-isle.vercel.app/?lab=1
-- Likely FPS: **41.6** (range 11.4 to 60, capped at 60 Hz)
-- Frame time: likely 24 ms (range 7.9 to 87.7 ms)
+- Likely FPS: **38.3** (range 10.7 to 60, capped at 60 Hz)
+- Frame time: likely 26.1 ms (range 8.6 to 93.5 ms)
 - Main limit: GPU
 - Confidence: low (spec-based guesses; use for comparing builds, not as a promise)
 - GPU costs from: spec-based guess (profile.gpuPrior)
@@ -12,17 +12,17 @@
 
 ## Where the device time goes (per frame, estimated)
 
-- CPU main thread: 7.8 ms
-- GPU total: 24 ms
-  - Shading pixels: 20.59 ms (3.55 reference megapixels, 15.45 per screen pixel)
+- CPU main thread: 7.6 ms
+- GPU total: 26.1 ms
+  - Shading pixels: 22.65 ms (3.91 reference megapixels, 17 per screen pixel)
   - Draw calls: 2.4 ms (40 per frame)
   - Triangles: 1.02 ms (170734 per frame)
   - Uploads: 0 ms (0 MB per frame)
 
 ## Measured in the cloud (inputs, exact counts)
 
-- Window: steady phase, 202 frames over 19.2 s (cloud FPS 10.5; SwiftShader, not comparable to the device)
-- Cloud GPU process time per frame: 292 ms; main thread per frame: 7.9 ms
+- Window: steady phase, 141 frames over 19.2 s (cloud FPS 7.3; SwiftShader, not comparable to the device)
+- Cloud GPU process time per frame: 425.8 ms; main thread per frame: 7.7 ms
 - Canvas: 229792 pixels
 - Cloud renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
 
