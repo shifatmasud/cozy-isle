@@ -2,7 +2,7 @@
   "tool": "shade-device-lab",
   "version": 1,
   "url": "https://cozy-isle.vercel.app/?lab=1",
-  "when": "2026-12-03T19:38:17.440Z",
+  "when": "2026-12-04T10:02:35.152Z",
   "device": {
     "id": "phone",
     "name": "Shifat's phone (Samsung Galaxy M02s, Adreno 506)"
@@ -23,8 +23,8 @@
     },
     "cpuRate": 6,
     "cpuMode": "fallback (not calibrated on the real device)",
-    "hostBenchMs": 105.4,
-    "effectiveCpuRate": 7.07,
+    "hostBenchMs": 75.9,
+    "effectiveCpuRate": 6.05,
     "webglShim": true,
     "heapCapMb": null
   },
@@ -76,45 +76,45 @@
         "mb": 0
       }
     ],
-    "lastByteMs": 1423.8,
-    "ttfbMs": 191.1,
-    "fcpMs": 1488,
-    "domContentLoadedMs": 982.1,
-    "loadEventMs": 982.8,
-    "firstDrawMs": 7634.5,
+    "lastByteMs": 1365.6,
+    "ttfbMs": 197,
+    "fcpMs": 1356,
+    "domContentLoadedMs": 1001.5,
+    "loadEventMs": 1002.4,
+    "firstDrawMs": 4566.5,
     "timeToSmoothMs": null,
     "loadPhaseLongTasks": {
-      "count": 4,
-      "perMin": 191.6,
-      "longestMs": 130,
-      "totalMs": 350,
-      "blockingMs": 150,
-      "blockingMsPerMin": 7183.9
+      "count": 3,
+      "perMin": 149.8,
+      "longestMs": 107,
+      "totalMs": 246,
+      "blockingMs": 96,
+      "blockingMsPerMin": 4792.8
     },
     "error": null
   },
   "play": {
     "frames": {
-      "frames": 214,
-      "seconds": 41.3,
-      "avgFps": 5.2,
+      "frames": 365,
+      "seconds": 37.8,
+      "avgFps": 9.6,
       "frameMs": {
-        "n": 213,
-        "mean": 193.7,
-        "p50": 183.4,
-        "p90": 350,
-        "p95": 366.7,
-        "p99": 466.7,
-        "max": 700,
-        "sd": 104.6
+        "n": 364,
+        "mean": 103.8,
+        "p50": 100,
+        "p90": 183.3,
+        "p95": 183.4,
+        "p99": 283.4,
+        "max": 483.3,
+        "sd": 52.7
       },
-      "overBudgetPct": 92,
-      "hitches": 177,
-      "hitchesPerMin": 257.4,
-      "jitterMs": 119.8,
-      "longestFrameMs": 700,
+      "overBudgetPct": 89.6,
+      "hitches": 123,
+      "hitchesPerMin": 195.3,
+      "jitterMs": 52.8,
+      "longestFrameMs": 483.3,
       "drawsPerFrame": {
-        "n": 213,
+        "n": 364,
         "mean": 40,
         "p50": 40,
         "p90": 40,
@@ -124,7 +124,7 @@
         "sd": 0
       },
       "trisPerFrame": {
-        "n": 213,
+        "n": 364,
         "mean": 170734,
         "p50": 170734,
         "p90": 170734,
@@ -136,53 +136,65 @@
       "canvasPixelsMax": 278944
     },
     "longTasks": {
-      "count": 1,
-      "perMin": 1.4,
-      "longestMs": 525,
-      "totalMs": 525,
-      "blockingMs": 475,
-      "blockingMsPerMin": 685.4
+      "count": 2,
+      "perMin": 3.2,
+      "longestMs": 353,
+      "totalMs": 407,
+      "blockingMs": 307,
+      "blockingMsPerMin": 485.2
     },
-    "mainThreadBusyPct": 6.8,
+    "mainThreadBusyPct": 9.4,
     "topScripts": [
       {
         "script": "o @ index-Dk-hiJCZ.js",
-        "ms": 1221.8,
-        "count": 101,
-        "longestMs": 512.5
+        "ms": 1122.2,
+        "count": 112,
+        "longestMs": 343.8
       },
       {
-        "script": "FrameRequestCallback @ ",
-        "ms": 23.3,
-        "count": 3,
-        "longestMs": 9.5
+        "script": "PerformanceObserverCallback @ ",
+        "ms": 15.8,
+        "count": 2,
+        "longestMs": 9.9
+      },
+      {
+        "script": "TimerHandler:setTimeout @ index-Dk-hiJCZ.js",
+        "ms": 9.7,
+        "count": 1,
+        "longestMs": 9.7
       },
       {
         "script": "U @ index-Dk-hiJCZ.js",
-        "ms": 10.5,
+        "ms": 9.1,
         "count": 1,
-        "longestMs": 10.5
+        "longestMs": 9.1
+      },
+      {
+        "script": "IO @ index-Dk-hiJCZ.js",
+        "ms": 7.8,
+        "count": 1,
+        "longestMs": 7.8
       },
       {
         "script": "LO @ index-Dk-hiJCZ.js",
-        "ms": 7.3,
+        "ms": 7.2,
         "count": 1,
-        "longestMs": 7.3
+        "longestMs": 7.2
       },
       {
         "script": "x @ index-Dk-hiJCZ.js",
-        "ms": 7,
+        "ms": 6.7,
         "count": 1,
-        "longestMs": 7
+        "longestMs": 6.7
       }
     ]
   },
   "drift": {
-    "firstThirdP50Ms": 183.3,
-    "lastThirdP50Ms": 183.3,
-    "firstThirdP95Ms": 366.8,
-    "lastThirdP95Ms": 350,
-    "heapGrowthMbPerMin": 0.6,
+    "firstThirdP50Ms": 100,
+    "lastThirdP50Ms": 100,
+    "firstThirdP95Ms": 183.3,
+    "lastThirdP95Ms": 183.3,
+    "heapGrowthMbPerMin": 0.76,
     "gpuGrowthMbPerMin": 0
   },
   "gpu": {
@@ -191,14 +203,14 @@
     "spoofedRenderer": "ANGLE (Qualcomm, Adreno (TM) 506, OpenGL ES 3.2 V@415.0 (GIT@7677c8b89e Id4b4c8da21 1589356105) (Date:05/13/20))",
     "contexts": 2,
     "programs": 6,
-    "shaderLinkMs": 45.8,
+    "shaderLinkMs": 19.8,
     "shaderCompileMs": 0,
     "linkCount": 7,
     "textures": 26,
     "largestTexturePx": 2048,
     "oversizeTextures": 0,
     "drawsPerFrame": {
-      "n": 213,
+      "n": 364,
       "mean": 40,
       "p50": 40,
       "p90": 40,
@@ -208,7 +220,7 @@
       "sd": 0
     },
     "trisPerFrame": {
-      "n": 213,
+      "n": 364,
       "mean": 170734,
       "p50": 170734,
       "p90": 170734,
@@ -218,16 +230,16 @@
       "sd": 0
     },
     "canvasPixelsMax": 278944,
-    "gpuProcessCoresPlay": 3.11
+    "gpuProcessCoresPlay": 2.91
   },
   "memory": {
-    "jsHeapPeakMb": 32.6,
+    "jsHeapPeakMb": 38.4,
     "gpuEstPeakMb": 39.5,
-    "combinedPeakMb": 72.1,
-    "heapGrowthMbPerMin": 0.6,
+    "combinedPeakMb": 77.9,
+    "heapGrowthMbPerMin": 0.76,
     "gpuGrowthMbPerMin": 0,
-    "hostRendererRssPeakMb": 549,
-    "hostGpuProcessRssPeakMb": 302,
+    "hostRendererRssPeakMb": 541.1,
+    "hostGpuProcessRssPeakMb": 315.9,
     "heapCapMb": null,
     "endGpu": {
       "gpuEstMb": 39.48567008972168,
@@ -241,29 +253,29 @@
     {
       "name": "load",
       "a": 0,
-      "b": 1252.8000000000175,
-      "seconds": 1.3,
+      "b": 1201.7999999999884,
+      "seconds": 1.2,
       "frames": {
-        "frames": 20,
+        "frames": 23,
         "seconds": 0.6,
-        "avgFps": 31.7,
+        "avgFps": 37.7,
         "frameMs": {
-          "n": 19,
-          "mean": 31.6,
+          "n": 22,
+          "mean": 26.5,
           "p50": 16.7,
-          "p90": 100.1,
-          "p95": 199.9,
-          "p99": 199.9,
-          "max": 199.9,
-          "sd": 43.9
+          "p90": 16.7,
+          "p95": 116.7,
+          "p99": 133.3,
+          "max": 133.3,
+          "sd": 31.2
         },
-        "overBudgetPct": 10.5,
+        "overBudgetPct": 9.1,
         "hitches": 2,
-        "hitchesPerMin": 200,
-        "jitterMs": 11.2,
-        "longestFrameMs": 199.9,
+        "hitchesPerMin": 205.7,
+        "jitterMs": 5.6,
+        "longestFrameMs": 133.3,
         "drawsPerFrame": {
-          "n": 19,
+          "n": 22,
           "mean": 0,
           "p50": 0,
           "p90": 0,
@@ -273,7 +285,7 @@
           "sd": 0
         },
         "trisPerFrame": {
-          "n": 19,
+          "n": 22,
           "mean": 0,
           "p50": 0,
           "p90": 0,
@@ -285,41 +297,41 @@
         "canvasPixelsMax": 45000
       },
       "longTasks": {
-        "count": 4,
-        "perMin": 191.6,
-        "longestMs": 130,
-        "totalMs": 350,
-        "blockingMs": 150,
-        "blockingMsPerMin": 7183.9
+        "count": 3,
+        "perMin": 149.8,
+        "longestMs": 107,
+        "totalMs": 246,
+        "blockingMs": 96,
+        "blockingMsPerMin": 4792.8
       },
-      "mainThreadBusyPct": 38,
-      "rendererCores": 0.93,
-      "gpuProcessCores": 0.45
+      "mainThreadBusyPct": null,
+      "rendererCores": null,
+      "gpuProcessCores": null
     },
     {
       "name": "loaded",
-      "a": 1252.8000000000175,
-      "b": 21773.199999999983,
-      "seconds": 20.5,
+      "a": 1201.7999999999884,
+      "b": 12963.799999999988,
+      "seconds": 11.8,
       "frames": {
         "frames": 15,
-        "seconds": 20.2,
-        "avgFps": 0.7,
+        "seconds": 11.5,
+        "avgFps": 1.2,
         "frameMs": {
           "n": 14,
-          "mean": 1442.8,
-          "p50": 149.9,
-          "p90": 433.3,
-          "p95": 17932.6,
-          "p99": 17932.6,
-          "max": 17932.6,
-          "sd": 4574.9
+          "mean": 821.4,
+          "p50": 100,
+          "p90": 316.6,
+          "p95": 9883,
+          "p99": 9883,
+          "max": 9883,
+          "sd": 2515
         },
-        "overBudgetPct": 100,
-        "hitches": 9,
-        "hitchesPerMin": 26.7,
-        "jitterMs": 2875.6,
-        "longestFrameMs": 17932.6,
+        "overBudgetPct": 71.4,
+        "hitches": 7,
+        "hitchesPerMin": 36.5,
+        "jitterMs": 1607.6,
+        "longestFrameMs": 9883,
         "drawsPerFrame": {
           "n": 14,
           "mean": 31.5,
@@ -344,42 +356,42 @@
       },
       "longTasks": {
         "count": 3,
-        "perMin": 8.8,
-        "longestMs": 11937,
-        "totalMs": 17937,
-        "blockingMs": 17787,
-        "blockingMsPerMin": 52007.8
+        "perMin": 15.3,
+        "longestMs": 6845,
+        "totalMs": 9988,
+        "blockingMs": 9838,
+        "blockingMsPerMin": 50185.3
       },
-      "mainThreadBusyPct": 91,
-      "rendererCores": 0.08,
-      "gpuProcessCores": 0.31
+      "mainThreadBusyPct": 92.8,
+      "rendererCores": 0.9,
+      "gpuProcessCores": 1.89
     },
     {
       "name": "play",
-      "a": 21773.199999999983,
-      "b": 42628.399999999994,
-      "seconds": 20.9,
+      "a": 12963.799999999988,
+      "b": 30000.699999999983,
+      "seconds": 17,
       "frames": {
-        "frames": 102,
-        "seconds": 20.6,
-        "avgFps": 4.9,
+        "frames": 147,
+        "seconds": 16.9,
+        "avgFps": 8.6,
         "frameMs": {
-          "n": 101,
-          "mean": 204.3,
-          "p50": 200,
-          "p90": 366.6,
-          "p95": 383.3,
-          "p99": 516.6,
-          "max": 700,
-          "sd": 113.7
+          "n": 146,
+          "mean": 115.7,
+          "p50": 100,
+          "p90": 199.9,
+          "p95": 233.3,
+          "p99": 350,
+          "max": 483.3,
+          "sd": 65.4
         },
-        "overBudgetPct": 90.1,
-        "hitches": 85,
-        "hitchesPerMin": 247.2,
-        "jitterMs": 127.7,
-        "longestFrameMs": 700,
+        "overBudgetPct": 89.7,
+        "hitches": 60,
+        "hitchesPerMin": 213,
+        "jitterMs": 62.3,
+        "longestFrameMs": 483.3,
         "drawsPerFrame": {
-          "n": 101,
+          "n": 146,
           "mean": 40,
           "p50": 40,
           "p90": 40,
@@ -389,7 +401,7 @@
           "sd": 0
         },
         "trisPerFrame": {
-          "n": 101,
+          "n": 146,
           "mean": 170734,
           "p50": 170734,
           "p90": 170734,
@@ -401,43 +413,43 @@
         "canvasPixelsMax": 278944
       },
       "longTasks": {
-        "count": 1,
-        "perMin": 2.9,
-        "longestMs": 525,
-        "totalMs": 525,
-        "blockingMs": 475,
-        "blockingMsPerMin": 1366.6
+        "count": 2,
+        "perMin": 7,
+        "longestMs": 353,
+        "totalMs": 407,
+        "blockingMs": 307,
+        "blockingMsPerMin": 1081.2
       },
-      "mainThreadBusyPct": 8.6,
-      "rendererCores": 0.73,
-      "gpuProcessCores": 3.07
+      "mainThreadBusyPct": 10.8,
+      "rendererCores": 0.79,
+      "gpuProcessCores": 2.71
     },
     {
       "name": "steady",
-      "a": 42628.399999999994,
-      "b": 62644.19999999998,
+      "a": 30000.699999999983,
+      "b": 50004.09999999998,
       "seconds": 20,
       "frames": {
-        "frames": 109,
-        "seconds": 19.9,
-        "avgFps": 5.4,
+        "frames": 209,
+        "seconds": 19.8,
+        "avgFps": 10.5,
         "frameMs": {
-          "n": 108,
-          "mean": 184.4,
-          "p50": 183.3,
-          "p90": 350,
-          "p95": 366.7,
-          "p99": 366.8,
-          "max": 383.4,
-          "sd": 96.4
+          "n": 208,
+          "mean": 95.2,
+          "p50": 100,
+          "p90": 133.4,
+          "p95": 183.3,
+          "p99": 183.4,
+          "max": 200,
+          "sd": 37.2
         },
-        "overBudgetPct": 93.5,
-        "hitches": 88,
-        "hitchesPerMin": 265.1,
-        "jitterMs": 117.5,
-        "longestFrameMs": 383.4,
+        "overBudgetPct": 90.9,
+        "hitches": 58,
+        "hitchesPerMin": 175.8,
+        "jitterMs": 41.7,
+        "longestFrameMs": 200,
         "drawsPerFrame": {
-          "n": 108,
+          "n": 208,
           "mean": 40,
           "p50": 40,
           "p90": 40,
@@ -447,7 +459,7 @@
           "sd": 0
         },
         "trisPerFrame": {
-          "n": 108,
+          "n": 208,
           "mean": 170734,
           "p50": 170734,
           "p90": 170734,
@@ -466,9 +478,9 @@
         "blockingMs": 0,
         "blockingMsPerMin": 0
       },
-      "mainThreadBusyPct": 4.9,
-      "rendererCores": 0.73,
-      "gpuProcessCores": 3.16
+      "mainThreadBusyPct": 8.3,
+      "rendererCores": 0.79,
+      "gpuProcessCores": 3.07
     }
   ],
   "cpuProfile": null,
@@ -477,7 +489,7 @@
       "area": "smooth",
       "id": "avgFps",
       "label": "Average FPS during play",
-      "value": 5.2,
+      "value": 9.6,
       "target": 25,
       "op": ">=",
       "unit": "fps",
@@ -489,7 +501,7 @@
       "area": "smooth",
       "id": "p95FrameMs",
       "label": "95% of frames faster than",
-      "value": 366.7,
+      "value": 183.4,
       "target": 50,
       "op": "<=",
       "unit": "ms",
@@ -501,7 +513,7 @@
       "area": "smooth",
       "id": "p99FrameMs",
       "label": "99% of frames faster than",
-      "value": 466.7,
+      "value": 283.4,
       "target": 67,
       "op": "<=",
       "unit": "ms",
@@ -513,7 +525,7 @@
       "area": "smooth",
       "id": "overBudgetPct",
       "label": "Frames slower than 40 ms",
-      "value": 92,
+      "value": 89.6,
       "target": 10,
       "op": "<=",
       "unit": "%",
@@ -525,7 +537,7 @@
       "area": "smooth",
       "id": "jitterMs",
       "label": "Frame-to-frame change (steadiness)",
-      "value": 119.8,
+      "value": 52.8,
       "target": 8,
       "op": "<=",
       "unit": "ms",
@@ -537,7 +549,7 @@
       "area": "smooth",
       "id": "hitchesPerMin",
       "label": "Hitches over 100 ms per minute",
-      "value": 257.4,
+      "value": 195.3,
       "target": 2,
       "op": "<=",
       "unit": "/min",
@@ -561,7 +573,7 @@
       "area": "cpu",
       "id": "mainThreadBusyPct",
       "label": "Main thread busy during play",
-      "value": 6.8,
+      "value": 9.4,
       "target": 70,
       "op": "<=",
       "unit": "%",
@@ -573,7 +585,7 @@
       "area": "cpu",
       "id": "longestTaskMs",
       "label": "Longest main-thread task during play",
-      "value": 525,
+      "value": 353,
       "target": 100,
       "op": "<=",
       "unit": "ms",
@@ -585,7 +597,7 @@
       "area": "cpu",
       "id": "blockingMsPerMin",
       "label": "Blocking time per minute during play",
-      "value": 685.4,
+      "value": 485.2,
       "target": 1000,
       "op": "<=",
       "unit": "ms/min",
@@ -645,7 +657,7 @@
       "area": "gpu",
       "id": "shaderLinkMs",
       "label": "Time blocked on shader compile and link",
-      "value": 45.8,
+      "value": 19.8,
       "target": 2000,
       "op": "<=",
       "unit": "ms",
@@ -669,7 +681,7 @@
       "area": "memory",
       "id": "jsHeapPeakMb",
       "label": "JavaScript heap peak",
-      "value": 32.6,
+      "value": 38.4,
       "target": 200,
       "op": "<=",
       "unit": "MB",
@@ -693,7 +705,7 @@
       "area": "memory",
       "id": "combinedPeakMb",
       "label": "Heap plus GPU estimate peak",
-      "value": 72.1,
+      "value": 77.9,
       "target": 400,
       "op": "<=",
       "unit": "MB",
@@ -705,7 +717,7 @@
       "area": "memory",
       "id": "heapGrowthMbPerMin",
       "label": "Heap growth during steady play",
-      "value": 0.6,
+      "value": 0.76,
       "target": 5,
       "op": "<=",
       "unit": "MB/min",
@@ -741,7 +753,7 @@
       "area": "load",
       "id": "firstDrawMs",
       "label": "Time to first WebGL draw",
-      "value": 7634.5,
+      "value": 4566.5,
       "target": 20000,
       "op": "<=",
       "unit": "ms",
