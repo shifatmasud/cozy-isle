@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 34.5,
-    "likely": 20.7,
-    "worst": 9.9,
+    "best": 44.2,
+    "likely": 26.5,
+    "worst": 10.4,
     "capHz": 60
   },
   "frameMs": {
-    "best": 29,
-    "likely": 48.3,
-    "worst": 101,
+    "best": 22.6,
+    "likely": 37.7,
+    "worst": 95.9,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 15.2,
-    "gpuMsPerFrame": 48.3,
+    "cpuMsPerFrame": 25.4,
+    "gpuMsPerFrame": 37.7,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 41.91,
+      "shadingMs": 31.35,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 47,
-    "windowSec": 19.3,
-    "cloudFps": 2.4,
+    "frames": 65,
+    "windowSec": 19.1,
+    "cloudFps": 3.4,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 12.5,
-    "shadingCostPerPixel": 17.81,
-    "cloudGpuMsPerFrame": 1298.9,
-    "cloudMainMsPerFrame": 16
+    "shadingRefMpPerFrame": 9.35,
+    "shadingCostPerPixel": 13.32,
+    "cloudGpuMsPerFrame": 912.2,
+    "cloudMainMsPerFrame": 27.3
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervm5g69j",
     "coefficients": {
-      "msPerRefMP": 94.7714,
-      "msPerMTri": 334.375,
-      "msPerDraw": 0.0234,
-      "msPerUploadMB": 0.5469
+      "msPerRefMP": 82.8505,
+      "msPerMTri": 400,
+      "msPerDraw": 0.0422,
+      "msPerUploadMB": 0.4688
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-08T15:05:54.890Z"
+  "at": "2026-12-09T01:13:19.581Z"
 }
