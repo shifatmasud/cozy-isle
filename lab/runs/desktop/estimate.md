@@ -3,8 +3,8 @@
 **ESTIMATE, not measured on the device.** Estimated from a cloud run. Not measured on the device. Real FPS is only what the device itself shows.
 
 - Page: https://cozy-isle.vercel.app/?lab=1
-- Likely FPS: **18.4** (range 9.2 to 30.6, capped at 60 Hz)
-- Frame time: likely 54.4 ms (range 32.7 to 108.3 ms)
+- Likely FPS: **21.7** (range 10.3 to 36.1, capped at 60 Hz)
+- Frame time: likely 46.1 ms (range 27.7 to 97 ms)
 - Main limit: GPU
 - Confidence: low to medium (device tests saved, no real FPS anchor)
 - GPU costs from: measured on the device (2026-12-05T00:36:25.703Z)
@@ -12,21 +12,21 @@
 
 ## Where the device time goes (per frame, estimated)
 
-- CPU main thread: 12.6 ms
-- GPU total: 54.4 ms
-  - Shading pixels: 48.08 ms (14.34 reference megapixels, 20.43 per screen pixel)
+- CPU main thread: 14.9 ms
+- GPU total: 46.1 ms
+  - Shading pixels: 39.77 ms (11.86 reference megapixels, 16.9 per screen pixel)
   - Draw calls: 1 ms (40 per frame)
   - Triangles: 5.34 ms (339228 per frame)
   - Uploads: 0 ms (0 MB per frame)
 
 ## Measured in the cloud (inputs, exact counts)
 
-- Window: steady phase, 35 frames over 19.3 s (cloud FPS 1.8; SwiftShader, not comparable to the device)
-- Cloud GPU process time per frame: 1728.6 ms; main thread per frame: 13 ms
+- Window: steady phase, 49 frames over 19.2 s (cloud FPS 2.5; SwiftShader, not comparable to the device)
+- Cloud GPU process time per frame: 1240 ms; main thread per frame: 16 ms
 - Canvas: 702000 pixels
 - Cloud renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
 
 ## How to make it real
 
 1. Open https://shifatmasud.github.io/shade-device-lab/ on the device, tap Run, and save the result with `node scripts/calibrate-apply.mjs <device> '<JSON>'`. This replaces the guesses with measured CPU and GPU costs.
-2. Read the FPS the game shows on the device (for Shade Verse: add `?debug`) in the same scene, then run `node scripts/anchor.mjs --device <device> --estimate <this folder>/estimate.json --fps <number>`.
+2. Read the FPS the game shows on the device (its own FPS overlay or DevTools) in the same scene, then run `node scripts/anchor.mjs --device <device> --estimate <this folder>/estimate.json --fps <number>`.

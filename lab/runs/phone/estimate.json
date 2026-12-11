@@ -2,28 +2,28 @@
   "kind": "ESTIMATE",
   "disclaimer": "Estimated from a cloud run. Not measured on the device. Real FPS is only what the device itself shows.",
   "confidence": "low to medium (device tests saved, no real FPS anchor)",
-  "gpuCostSource": "measured on the device (2026-12-05T00:16:28.634Z)",
+  "gpuCostSource": "measured on the device (2026-12-11T06:34:15.911Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 26.5,
-    "likely": 15.9,
-    "worst": 8.2,
+    "best": 38.6,
+    "likely": 23.1,
+    "worst": 11.1,
     "capHz": 60
   },
   "frameMs": {
-    "best": 37.8,
-    "likely": 62.9,
-    "worst": 121.8,
+    "best": 25.9,
+    "likely": 43.2,
+    "worst": 89.8,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 11.9,
-    "gpuMsPerFrame": 62.9,
+    "cpuMsPerFrame": 13.1,
+    "gpuMsPerFrame": 43.2,
     "gpuParts": {
-      "drawsMs": 0.38,
-      "trianglesMs": 1.27,
-      "shadingMs": 61.27,
+      "drawsMs": 0.41,
+      "trianglesMs": 1.25,
+      "shadingMs": 41.55,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,37 +37,37 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 83,
-    "windowSec": 18.3,
-    "cloudFps": 4.5,
+    "frames": 140,
+    "windowSec": 19.3,
+    "cloudFps": 7.2,
     "drawsPerFrame": 40,
     "trisPerFrame": 170734,
-    "canvasPixels": 228706,
+    "canvasPixels": 230061,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 5.65,
-    "shadingCostPerPixel": 24.7,
-    "cloudGpuMsPerFrame": 697.6,
-    "cloudMainMsPerFrame": 12.2
+    "shadingRefMpPerFrame": 3.87,
+    "shadingCostPerPixel": 16.83,
+    "cloudGpuMsPerFrame": 425.9,
+    "cloudMainMsPerFrame": 13.9
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervm5g69j",
     "coefficients": {
-      "msPerRefMP": 110.2686,
-      "msPerMTri": 431.25,
-      "msPerDraw": 0.0281,
-      "msPerUploadMB": 0.5859
+      "msPerRefMP": 94.7714,
+      "msPerMTri": 339.0625,
+      "msPerDraw": 0.0234,
+      "msPerUploadMB": 0.5078
     }
   },
   "deviceCoefficients": {
-    "msPerRefMP": 10.848,
-    "msPerMTri": 7.4375,
-    "msPerDraw": 0.0095,
-    "msPerUploadMB": 2.1234
+    "msPerRefMP": 10.7288,
+    "msPerMTri": 7.3281,
+    "msPerDraw": 0.0102,
+    "msPerUploadMB": 2.0547
   },
   "notes": [],
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "phone",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/phone",
-  "at": "2026-12-10T19:03:10.901Z"
+  "at": "2026-12-11T09:41:05.302Z"
 }
