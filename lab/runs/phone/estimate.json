@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-11T06:34:15.911Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 32.6,
-    "likely": 19.6,
-    "worst": 9.9,
+    "best": 38.4,
+    "likely": 23.1,
+    "worst": 11,
     "capHz": 60
   },
   "frameMs": {
-    "best": 30.7,
-    "likely": 51.1,
-    "worst": 100.8,
+    "best": 26,
+    "likely": 43.4,
+    "worst": 90.9,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 11.1,
-    "gpuMsPerFrame": 51.1,
+    "cpuMsPerFrame": 13.7,
+    "gpuMsPerFrame": 43.4,
     "gpuParts": {
       "drawsMs": 0.41,
       "trianglesMs": 1.25,
-      "shadingMs": 49.48,
+      "shadingMs": 41.72,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 102,
-    "windowSec": 19.3,
-    "cloudFps": 5.3,
+    "frames": 131,
+    "windowSec": 18.4,
+    "cloudFps": 7.1,
     "drawsPerFrame": 40,
     "trisPerFrame": 170734,
     "canvasPixels": 230061,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 4.61,
-    "shadingCostPerPixel": 20.05,
-    "cloudGpuMsPerFrame": 578.9,
-    "cloudMainMsPerFrame": 12.1
+    "shadingRefMpPerFrame": 3.89,
+    "shadingCostPerPixel": 16.9,
+    "cloudGpuMsPerFrame": 426.8,
+    "cloudMainMsPerFrame": 14.1
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervm5g69j",
     "coefficients": {
-      "msPerRefMP": 109.6725,
-      "msPerMTri": 421.875,
-      "msPerDraw": 0.0281,
-      "msPerUploadMB": 0.5664
+      "msPerRefMP": 94.7714,
+      "msPerMTri": 335.9375,
+      "msPerDraw": 0.0227,
+      "msPerUploadMB": 0.5273
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "phone",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/phone",
-  "at": "2026-12-17T15:31:05.085Z"
+  "at": "2026-12-17T19:56:50.690Z"
 }
