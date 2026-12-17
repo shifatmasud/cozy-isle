@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 42.3,
-    "likely": 25.4,
-    "worst": 10,
+    "best": 47.1,
+    "likely": 28.2,
+    "worst": 12.5,
     "capHz": 60
   },
   "frameMs": {
-    "best": 23.6,
-    "likely": 39.4,
-    "worst": 99.9,
+    "best": 21.3,
+    "likely": 35.4,
+    "worst": 79.8,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 26.4,
-    "gpuMsPerFrame": 39.4,
+    "cpuMsPerFrame": 15.6,
+    "gpuMsPerFrame": 35.4,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 33.04,
+      "shadingMs": 29.08,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 58,
+    "frames": 62,
     "windowSec": 18.3,
-    "cloudFps": 3.2,
+    "cloudFps": 3.4,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
-    "canvasPixels": 702000,
+    "canvasPixels": 578790,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 9.86,
-    "shadingCostPerPixel": 14.04,
-    "cloudGpuMsPerFrame": 1020.5,
-    "cloudMainMsPerFrame": 27
+    "shadingRefMpPerFrame": 8.67,
+    "shadingCostPerPixel": 14.98,
+    "cloudGpuMsPerFrame": 919,
+    "cloudMainMsPerFrame": 15.4
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
-    "host": "ip-10-0-134-89",
+    "host": "ip-10-0-140-249",
     "coefficients": {
       "msPerRefMP": 89.407,
-      "msPerMTri": 406.25,
-      "msPerDraw": 0.0383,
-      "msPerUploadMB": 0.3711
+      "msPerMTri": 418.75,
+      "msPerDraw": 0.0398,
+      "msPerUploadMB": 0.4297
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-17T02:36:02.856Z"
+  "at": "2026-12-17T08:55:07.796Z"
 }
