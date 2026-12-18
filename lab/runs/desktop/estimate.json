@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 43,
-    "likely": 25.8,
-    "worst": 11.8,
+    "best": 30.1,
+    "likely": 18.1,
+    "worst": 9.1,
     "capHz": 60
   },
   "frameMs": {
-    "best": 23.2,
-    "likely": 38.7,
-    "worst": 84.7,
+    "best": 33.2,
+    "likely": 55.4,
+    "worst": 109.8,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 15.1,
-    "gpuMsPerFrame": 38.7,
+    "cpuMsPerFrame": 12.5,
+    "gpuMsPerFrame": 55.4,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 32.38,
+      "shadingMs": 49.05,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 60,
+    "frames": 35,
     "windowSec": 19.3,
-    "cloudFps": 3.1,
+    "cloudFps": 1.8,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 9.66,
-    "shadingCostPerPixel": 13.76,
-    "cloudGpuMsPerFrame": 1004,
-    "cloudMainMsPerFrame": 14.6
+    "shadingRefMpPerFrame": 14.63,
+    "shadingCostPerPixel": 20.84,
+    "cloudGpuMsPerFrame": 1761.7,
+    "cloudMainMsPerFrame": 12.2
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
-    "host": "ip-10-0-135-234",
+    "host": "runnervmee2he",
     "coefficients": {
-      "msPerRefMP": 89.407,
-      "msPerMTri": 409.375,
-      "msPerDraw": 0.0406,
-      "msPerUploadMB": 0.3711
+      "msPerRefMP": 110.2686,
+      "msPerMTri": 434.375,
+      "msPerDraw": 0.0273,
+      "msPerUploadMB": 0.5859
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-18T08:41:27.544Z"
+  "at": "2026-12-18T15:22:29.810Z"
 }
