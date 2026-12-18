@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 30.7,
-    "likely": 18.4,
-    "worst": 9,
+    "best": 43,
+    "likely": 25.8,
+    "worst": 11.8,
     "capHz": 60
   },
   "frameMs": {
-    "best": 32.6,
-    "likely": 54.4,
-    "worst": 110.8,
+    "best": 23.2,
+    "likely": 38.7,
+    "worst": 84.7,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 14.7,
-    "gpuMsPerFrame": 54.4,
+    "cpuMsPerFrame": 15.1,
+    "gpuMsPerFrame": 38.7,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 48.03,
+      "shadingMs": 32.38,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 35,
+    "frames": 60,
     "windowSec": 19.3,
-    "cloudFps": 1.8,
+    "cloudFps": 3.1,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 14.33,
-    "shadingCostPerPixel": 20.41,
-    "cloudGpuMsPerFrame": 1729.1,
-    "cloudMainMsPerFrame": 14.7
+    "shadingRefMpPerFrame": 9.66,
+    "shadingCostPerPixel": 13.76,
+    "cloudGpuMsPerFrame": 1004,
+    "cloudMainMsPerFrame": 14.6
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
-    "host": "runnervmee2he",
+    "host": "ip-10-0-135-234",
     "coefficients": {
-      "msPerRefMP": 110.2686,
-      "msPerMTri": 437.5,
-      "msPerDraw": 0.0281,
-      "msPerUploadMB": 0.625
+      "msPerRefMP": 89.407,
+      "msPerMTri": 409.375,
+      "msPerDraw": 0.0406,
+      "msPerUploadMB": 0.3711
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-18T02:32:25.337Z"
+  "at": "2026-12-18T08:41:27.544Z"
 }
