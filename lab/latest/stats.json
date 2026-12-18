@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-18T15:17:38.141Z",
-  "sha": "260c36d1a5276ec0fda7c9fca13099b13bcabde6",
+  "at": "2026-12-18T19:50:13.770Z",
+  "sha": "d37e008a61dd81560e5020f5832b37fd70834b81",
   "url": "https://cozy-isle.vercel.app",
   "devices": {
     "phone": {
       "tier": "low",
-      "readyMs": 12240,
+      "readyMs": 8945,
       "overview": {
         "tier": "low",
         "dpr": 0.836,
@@ -17,10 +17,10 @@
         "programs": 6,
         "geometries": 46,
         "textures": 25,
-        "fpsCloud": 5,
-        "p95ms": 412,
-        "jsHeapMb": 17,
-        "frames": 180
+        "fpsCloud": 9,
+        "p95ms": 248.3,
+        "jsHeapMb": 20,
+        "frames": 240
       },
       "views": {
         "forest": {
@@ -34,10 +34,10 @@
           "programs": 6,
           "geometries": 44,
           "textures": 24,
-          "fpsCloud": 3,
-          "p95ms": 726.8,
-          "jsHeapMb": 17,
-          "frames": 60
+          "fpsCloud": 5,
+          "p95ms": 418.2,
+          "jsHeapMb": 20,
+          "frames": 90
         },
         "meadow": {
           "tier": "low",
@@ -50,10 +50,10 @@
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 4,
-          "p95ms": 486.5,
-          "jsHeapMb": 17,
-          "frames": 90
+          "fpsCloud": 5,
+          "p95ms": 437.5,
+          "jsHeapMb": 20,
+          "frames": 120
         },
         "tropics": {
           "tier": "low",
@@ -66,10 +66,10 @@
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 4,
-          "p95ms": 642.6,
-          "jsHeapMb": 17,
-          "frames": 120
+          "fpsCloud": 7,
+          "p95ms": 290.7,
+          "jsHeapMb": 20,
+          "frames": 150
         },
         "desert": {
           "tier": "low",
@@ -82,10 +82,10 @@
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 5,
-          "p95ms": 360.7,
-          "jsHeapMb": 17,
-          "frames": 150
+          "fpsCloud": 7,
+          "p95ms": 262.1,
+          "jsHeapMb": 20,
+          "frames": 180
         },
         "reef": {
           "tier": "low",
@@ -98,10 +98,10 @@
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 5,
-          "p95ms": 412,
-          "jsHeapMb": 17,
-          "frames": 180
+          "fpsCloud": 9,
+          "p95ms": 248.3,
+          "jsHeapMb": 20,
+          "frames": 240
         }
       },
       "parts": {
@@ -189,11 +189,11 @@
     },
     "laptop": {
       "tier": "medium",
-      "readyMs": 11612,
+      "readyMs": 9344,
       "overview": {
         "tier": "medium",
-        "dpr": 0.921,
-        "canvasPixels": 723350,
+        "dpr": 0.836,
+        "canvasPixels": 595602,
         "calls": 24,
         "triangles": 204010,
         "peakCalls": 46,
@@ -201,32 +201,32 @@
         "programs": 6,
         "geometries": 46,
         "textures": 25,
-        "fpsCloud": 1,
-        "p95ms": 1666.9,
-        "jsHeapMb": 28,
-        "frames": 90
+        "fpsCloud": 2,
+        "p95ms": 1085.8,
+        "jsHeapMb": 32,
+        "frames": 120
       },
       "views": {
         "forest": {
           "tier": "medium",
           "dpr": 0.921,
           "canvasPixels": 723350,
-          "calls": 28,
-          "triangles": 246466,
+          "calls": 40,
+          "triangles": 339228,
           "peakCalls": 40,
           "peakTriangles": 339228,
           "programs": 6,
-          "geometries": 44,
-          "textures": 24,
+          "geometries": 39,
+          "textures": 22,
           "fpsCloud": 2,
-          "p95ms": 651.7,
-          "jsHeapMb": 28,
+          "p95ms": 598.9,
+          "jsHeapMb": 32,
           "frames": 30
         },
         "meadow": {
           "tier": "medium",
-          "dpr": 0.921,
-          "canvasPixels": 723350,
+          "dpr": 0.836,
+          "canvasPixels": 595602,
           "calls": 43,
           "triangles": 434880,
           "peakCalls": 43,
@@ -234,15 +234,15 @@
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 1,
-          "p95ms": 1666.9,
-          "jsHeapMb": 28,
+          "fpsCloud": 3,
+          "p95ms": 937.1,
+          "jsHeapMb": 32,
           "frames": 60
         },
         "tropics": {
           "tier": "medium",
-          "dpr": 0.921,
-          "canvasPixels": 723350,
+          "dpr": 0.836,
+          "canvasPixels": 595602,
           "calls": 43,
           "triangles": 434880,
           "peakCalls": 43,
@@ -250,31 +250,31 @@
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 1,
-          "p95ms": 1666.9,
-          "jsHeapMb": 28,
+          "fpsCloud": 3,
+          "p95ms": 937.1,
+          "jsHeapMb": 32,
           "frames": 60
         },
         "desert": {
           "tier": "medium",
-          "dpr": 0.921,
-          "canvasPixels": 723350,
-          "calls": 43,
-          "triangles": 434880,
-          "peakCalls": 43,
-          "peakTriangles": 434880,
+          "dpr": 0.836,
+          "canvasPixels": 595602,
+          "calls": 31,
+          "triangles": 274472,
+          "peakCalls": 46,
+          "peakTriangles": 450856,
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 1,
-          "p95ms": 1666.9,
-          "jsHeapMb": 28,
-          "frames": 60
+          "fpsCloud": 2,
+          "p95ms": 1086,
+          "jsHeapMb": 32,
+          "frames": 90
         },
         "reef": {
           "tier": "medium",
-          "dpr": 0.921,
-          "canvasPixels": 723350,
+          "dpr": 0.836,
+          "canvasPixels": 595602,
           "calls": 24,
           "triangles": 204010,
           "peakCalls": 46,
@@ -282,10 +282,10 @@
           "programs": 6,
           "geometries": 46,
           "textures": 25,
-          "fpsCloud": 1,
-          "p95ms": 1666.9,
-          "jsHeapMb": 28,
-          "frames": 90
+          "fpsCloud": 2,
+          "p95ms": 1085.8,
+          "jsHeapMb": 32,
+          "frames": 120
         }
       },
       "parts": {
