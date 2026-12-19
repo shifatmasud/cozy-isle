@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 31.2,
-    "likely": 18.7,
-    "worst": 9.4,
+    "best": 35.1,
+    "likely": 21.1,
+    "worst": 10.5,
     "capHz": 60
   },
   "frameMs": {
-    "best": 32.1,
-    "likely": 53.5,
-    "worst": 106.7,
+    "best": 28.5,
+    "likely": 47.4,
+    "worst": 95.7,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 12.6,
-    "gpuMsPerFrame": 53.5,
+    "cpuMsPerFrame": 12,
+    "gpuMsPerFrame": 47.4,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 47.15,
+      "shadingMs": 41.08,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 36,
-    "windowSec": 19.3,
-    "cloudFps": 1.9,
+    "frames": 48,
+    "windowSec": 19.2,
+    "cloudFps": 2.5,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 14.06,
-    "shadingCostPerPixel": 20.03,
-    "cloudGpuMsPerFrame": 1712.8,
-    "cloudMainMsPerFrame": 12.5
+    "shadingRefMpPerFrame": 12.25,
+    "shadingCostPerPixel": 17.45,
+    "cloudGpuMsPerFrame": 1268.1,
+    "cloudMainMsPerFrame": 12.4
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervmee2he",
     "coefficients": {
-      "msPerRefMP": 111.4607,
-      "msPerMTri": 425,
-      "msPerDraw": 0.0281,
-      "msPerUploadMB": 0.5859
+      "msPerRefMP": 94.1753,
+      "msPerMTri": 334.375,
+      "msPerDraw": 0.0234,
+      "msPerUploadMB": 0.5078
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-18T23:15:05.925Z"
+  "at": "2026-12-19T02:08:46.490Z"
 }
