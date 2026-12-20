@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 29.3,
-    "likely": 17.6,
-    "worst": 9,
+    "best": 42.7,
+    "likely": 25.6,
+    "worst": 11.6,
     "capHz": 60
   },
   "frameMs": {
-    "best": 34.1,
-    "likely": 56.8,
-    "worst": 111.6,
+    "best": 23.4,
+    "likely": 39,
+    "worst": 86.3,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 12,
-    "gpuMsPerFrame": 56.8,
+    "cpuMsPerFrame": 16,
+    "gpuMsPerFrame": 39,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 50.5,
+      "shadingMs": 32.67,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 34,
-    "windowSec": 19.3,
-    "cloudFps": 1.8,
+    "frames": 60,
+    "windowSec": 19.2,
+    "cloudFps": 3.1,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 15.06,
-    "shadingCostPerPixel": 21.46,
-    "cloudGpuMsPerFrame": 1816.2,
-    "cloudMainMsPerFrame": 13.2
+    "shadingRefMpPerFrame": 9.74,
+    "shadingCostPerPixel": 13.88,
+    "cloudGpuMsPerFrame": 1008,
+    "cloudMainMsPerFrame": 14.7
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
-    "host": "runnervmee2he",
+    "host": "ip-10-0-142-214",
     "coefficients": {
-      "msPerRefMP": 110.8646,
-      "msPerMTri": 428.125,
-      "msPerDraw": 0.0289,
-      "msPerUploadMB": 0.6055
+      "msPerRefMP": 88.8109,
+      "msPerMTri": 415.625,
+      "msPerDraw": 0.0422,
+      "msPerUploadMB": 0.3516
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-20T02:24:40.397Z"
+  "at": "2026-12-20T08:29:47.834Z"
 }
