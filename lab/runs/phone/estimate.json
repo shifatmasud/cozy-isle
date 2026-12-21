@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-11T06:34:15.911Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 32.4,
-    "likely": 19.5,
-    "worst": 9.9,
+    "best": 42.1,
+    "likely": 25.3,
+    "worst": 11.4,
     "capHz": 60
   },
   "frameMs": {
-    "best": 30.8,
-    "likely": 51.4,
-    "worst": 100.6,
+    "best": 23.7,
+    "likely": 39.6,
+    "worst": 87.6,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 10.6,
-    "gpuMsPerFrame": 51.4,
+    "cpuMsPerFrame": 16.2,
+    "gpuMsPerFrame": 39.6,
     "gpuParts": {
       "drawsMs": 0.41,
       "trianglesMs": 1.25,
-      "shadingMs": 49.74,
+      "shadingMs": 37.91,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 94,
-    "windowSec": 18.3,
-    "cloudFps": 5.1,
+    "frames": 189,
+    "windowSec": 18.4,
+    "cloudFps": 10.3,
     "drawsPerFrame": 40,
     "trisPerFrame": 170734,
     "canvasPixels": 230061,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 4.64,
-    "shadingCostPerPixel": 20.15,
-    "cloudGpuMsPerFrame": 586,
-    "cloudMainMsPerFrame": 11.8
+    "shadingRefMpPerFrame": 3.53,
+    "shadingCostPerPixel": 15.36,
+    "cloudGpuMsPerFrame": 290.1,
+    "cloudMainMsPerFrame": 18.2
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervmee2he",
     "coefficients": {
-      "msPerRefMP": 110.2686,
-      "msPerMTri": 431.25,
-      "msPerDraw": 0.0281,
-      "msPerUploadMB": 0.5664
+      "msPerRefMP": 69.1414,
+      "msPerMTri": 262.5,
+      "msPerDraw": 0.0242,
+      "msPerUploadMB": 0.4102
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "phone",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/phone",
-  "at": "2026-12-21T07:18:01.464Z"
+  "at": "2026-12-21T16:58:16.465Z"
 }
