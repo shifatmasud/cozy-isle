@@ -1,58 +1,58 @@
 # Device run: Shifat's phone (Samsung Galaxy M02s, Adreno 506)
 
 - **Page:** https://cozy-isle.vercel.app/?lab=1
-- **When:** 2026-12-20T22:05:31.498Z
+- **When:** 2026-12-21T01:13:47.291Z
 - **Screen:** 411 x 784 CSS px at pixel ratio 1.75, mobile, touch
-- **CPU:** 7.92x slower (calibrated). Checked under load: 8.2x.
+- **CPU:** 8.44x slower (calibrated). Checked under load: 9x.
 - **Network:** 4g (9 Mbps down, 1.5 Mbps up, 170 ms), cold cache
 - **GPU:** real renderer was "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)" (software, so frame times are rough). The page was told: "ANGLE (Qualcomm, Adreno (TM) 506, OpenGL ES 3.2 V@415.0 (GIT@7677c8b89e Id4b4c8da21 1589356105) (Date:05/13/20))".
 
-## Scorecard: 16 pass, 7 fail, 1 not measured
+## Scorecard: 15 pass, 8 fail, 1 not measured
 
 Confidence says how much a number from this cloud browser holds on the real device. High = counted work, the same on any device. Low = timing on different hardware.
 
 | Area | Check | Value | Target | Result | Confidence |
 |---|---|---|---|---|---|
-| smooth | Average FPS during play | 5.1 fps | >= 25 | FAIL | low |
-| smooth | 95% of frames faster than | 366.7 ms | <= 50 | FAIL | low |
-| smooth | 99% of frames faster than | 399.9 ms | <= 67 | FAIL | low |
-| smooth | Frames slower than 40 ms | 93.8 % | <= 10 | FAIL | low |
-| smooth | Frame-to-frame change (steadiness) | 102.7 ms | <= 8 | FAIL | low |
-| smooth | Hitches over 100 ms per minute | 265.3 /min | <= 2 | FAIL | low |
+| smooth | Average FPS during play | 5.8 fps | >= 25 | FAIL | low |
+| smooth | 95% of frames faster than | 316.6 ms | <= 50 | FAIL | low |
+| smooth | 99% of frames faster than | 350 ms | <= 67 | FAIL | low |
+| smooth | Frames slower than 40 ms | 96.1 % | <= 10 | FAIL | low |
+| smooth | Frame-to-frame change (steadiness) | 63 ms | <= 8 | FAIL | low |
+| smooth | Hitches over 100 ms per minute | 315.2 /min | <= 2 | FAIL | low |
 | smooth | Slowdown from start to end of steady play | 0 % | <= 15 | PASS | low |
-| cpu | Main thread busy during play | 8.5 % | <= 70 | PASS | medium |
-| cpu | Longest main-thread task during play | 469 ms | <= 100 | FAIL | medium |
-| cpu | Blocking time per minute during play | 636.7 ms/min | <= 1,000 | PASS | medium |
+| cpu | Main thread busy during play | 11.9 % | <= 70 | PASS | medium |
+| cpu | Longest main-thread task during play | 880 ms | <= 100 | FAIL | medium |
+| cpu | Blocking time per minute during play | 1,311.7 ms/min | <= 1,000 | FAIL | medium |
 | gpu | Draw calls per frame (95th pct) | 40 draws | <= 150 | PASS | high |
 | gpu | Triangles per frame (95th pct) | 170,734 tris | <= 250,000 | PASS | high |
 | gpu | Canvas pixels drawn each frame | 279,590 px | <= 322,224 | PASS | high |
 | gpu | Shader programs alive | 6 programs | <= 60 | PASS | high |
-| gpu | Time blocked on shader compile and link | 62.3 ms | <= 2,000 | PASS | low |
+| gpu | Time blocked on shader compile and link | 65.9 ms | <= 2,000 | PASS | low |
 | gpu | Textures larger than the device limit | 0 textures | <= 0 | PASS | high |
-| memory | JavaScript heap peak | 35.8 MB | <= 200 | PASS | high |
+| memory | JavaScript heap peak | 35.1 MB | <= 200 | PASS | high |
 | memory | GPU memory estimate peak | 39.5 MB | <= 200 | PASS | medium |
-| memory | Heap plus GPU estimate peak | 53.9 MB | <= 400 | PASS | medium |
-| memory | Heap growth during steady play | -0 MB/min | <= 5 | PASS | high |
+| memory | Heap plus GPU estimate peak | 74.6 MB | <= 400 | PASS | medium |
+| memory | Heap growth during steady play | -0.1 MB/min | <= 5 | PASS | high |
 | load | Downloaded on a cold load | 0.5 MB | <= 20 | PASS | high |
 | load | Requests on a cold load | 7 requests | <= 150 | PASS | high |
-| load | Time to first WebGL draw | 10,315.4 ms | <= 20,000 | PASS | low |
+| load | Time to first WebGL draw | 9,442.8 ms | <= 20,000 | PASS | low |
 | load | Time until frames are steady | - ms | <= 30,000 | N/A | low |
 
 ## Phases
 
 | Phase | Seconds | Avg FPS | p50 ms | p95 ms | p99 ms | Hitches | Long tasks | Main thread busy | Draws p95 |
 |---|---|---|---|---|---|---|---|---|---|
-| load | 1.8 | 18.3 | 16.7 | 283.3 | 366.7 | 3 | 4 | 39.5% | 0 |
-| loaded | 22 | 0.6 | 216.7 | 19,365.8 | 19,365.8 | 12 | 3 | 91% | 40 |
-| play | 20.6 | 4.9 | 200 | 383.3 | 483.4 | 88 | 3 | 10.6% | 40 |
-| steady | 20 | 5.3 | 183.3 | 366.7 | 383.3 | 89 | 0 | 6.5% | 40 |
+| load | 1.7 | 18.2 | 16.7 | 300 | 333.4 | 3 | 4 | 40.3% | 0 |
+| loaded | 21.6 | 0.6 | 183.3 | 19,515.9 | 19,515.9 | 11 | 3 | 96.4% | 40 |
+| play | 20.1 | 5.6 | 166.7 | 300 | 350 | 102 | 3 | 14.9% | 40 |
+| steady | 20 | 6.1 | 166.6 | 316.6 | 316.7 | 106 | 0 | 8.8% | 40 |
 
-Steady play, first third vs last third: p50 183.3 -> 183.3 ms, p95 300 -> 366.7 ms. Heap growth -0 MB/min, GPU estimate growth 0 MB/min.
+Steady play, first third vs last third: p50 166.6 -> 166.6 ms, p95 316.7 -> 300 ms. Heap growth -0.1 MB/min, GPU estimate growth 0 MB/min.
 
 ## Load
 
-- 0.5 MB in 7 requests (0 failed). Last byte at 1,922.1 ms.
-- First byte 197.7 ms, first paint 1,716 ms, load event 1,075.7 ms, first WebGL draw 10,315.4 ms, steady frames from - ms.
+- 0.5 MB in 7 requests (0 failed). Last byte at 1,891.8 ms.
+- First byte 210.3 ms, first paint 1,684 ms, load event 1,083.6 ms, first WebGL draw 9,442.8 ms, steady frames from - ms.
 - By type: Script 0.4 MB, Stylesheet 0.06 MB, Font 0.02 MB, Document 0 MB, Other 0 MB
 
 Largest files:
@@ -69,23 +69,23 @@ Largest files:
 
 - Draw calls per frame: p50 40, p95 40, max 40
 - Triangles per frame: p50 170,734, p95 170,734, max 170,734
-- Canvas pixels: 279,590. Shader programs: 6 (7 links, 62.3 ms blocked, compile 0 ms).
+- Canvas pixels: 279,590. Shader programs: 6 (7 links, 65.9 ms blocked, compile 2.5 ms).
 - Textures: 26, largest 2,048 px, over the device limit: 0.
 - Software GPU load on the cloud machine during play: 3.1 CPU cores (only useful to compare runs).
 
 ## Memory
 
-- JavaScript heap peak 35.8 MB, GPU estimate peak 39.5 MB, together 53.9 MB.
+- JavaScript heap peak 35.1 MB, GPU estimate peak 39.5 MB, together 74.6 MB.
 - GPU estimate at the end: textures 38.1 MB, buffers 1.4 MB, renderbuffers 0 MB.
-- Cloud process memory (not the device): renderer 516.6 MB, GPU process 303.4 MB.
+- Cloud process memory (not the device): renderer 547.7 MB, GPU process 300.9 MB.
 
 ## Scripts in slow frames during play
 
-- o @ index-Dk-hiJCZ.js: 1729.3 ms over 156 slow frames (longest 465.2 ms)
-- FrameRequestCallback @ : 17.7 ms over 3 slow frames (longest 6 ms)
-- U @ index-Dk-hiJCZ.js: 14.7 ms over 2 slow frames (longest 8.9 ms)
-- LO @ index-Dk-hiJCZ.js: 10.3 ms over 1 slow frames (longest 10.3 ms)
-- x @ index-Dk-hiJCZ.js: 10.1 ms over 1 slow frames (longest 10.1 ms)
+- o @ index-Dk-hiJCZ.js: 2528.5 ms over 183 slow frames (longest 867.3 ms)
+- U @ index-Dk-hiJCZ.js: 25.4 ms over 2 slow frames (longest 19.5 ms)
+- FrameRequestCallback @ : 19.6 ms over 2 slow frames (longest 9.8 ms)
+- x @ index-Dk-hiJCZ.js: 11.6 ms over 1 slow frames (longest 11.6 ms)
+- PerformanceObserverCallback @ : 7.9 ms over 1 slow frames (longest 7.9 ms)
 
 ## What this run cannot tell you
 
