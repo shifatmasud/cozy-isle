@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 42.6,
-    "likely": 25.6,
-    "worst": 11.4,
+    "best": 43.6,
+    "likely": 26.1,
+    "worst": 11.9,
     "capHz": 60
   },
   "frameMs": {
-    "best": 23.5,
-    "likely": 39.1,
-    "worst": 88,
+    "best": 23,
+    "likely": 38.3,
+    "worst": 84.3,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 17.2,
-    "gpuMsPerFrame": 39.1,
+    "cpuMsPerFrame": 15.4,
+    "gpuMsPerFrame": 38.3,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 32.77,
+      "shadingMs": 31.91,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 45,
-    "windowSec": 18.3,
-    "cloudFps": 2.5,
+    "frames": 61,
+    "windowSec": 19.4,
+    "cloudFps": 3.2,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 9.77,
-    "shadingCostPerPixel": 13.92,
-    "cloudGpuMsPerFrame": 1285.3,
-    "cloudMainMsPerFrame": 17.3
+    "shadingRefMpPerFrame": 9.52,
+    "shadingCostPerPixel": 13.56,
+    "cloudGpuMsPerFrame": 992.3,
+    "cloudMainMsPerFrame": 14.9
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
-    "host": "runnervmee2he",
+    "host": "ip-10-0-138-139",
     "coefficients": {
-      "msPerRefMP": 115.037,
-      "msPerMTri": 468.75,
-      "msPerDraw": 0.0469,
-      "msPerUploadMB": 0.5078
+      "msPerRefMP": 88.8109,
+      "msPerMTri": 428.125,
+      "msPerDraw": 0.0438,
+      "msPerUploadMB": 0.3711
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-23T09:54:25.675Z"
+  "at": "2026-12-23T16:59:30.324Z"
 }
