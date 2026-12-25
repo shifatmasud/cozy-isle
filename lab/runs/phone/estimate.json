@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-11T06:34:15.911Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 32.6,
-    "likely": 19.5,
-    "worst": 9.7,
+    "best": 42.4,
+    "likely": 25.5,
+    "worst": 11.7,
     "capHz": 60
   },
   "frameMs": {
-    "best": 30.7,
-    "likely": 51.2,
-    "worst": 103.3,
+    "best": 23.6,
+    "likely": 39.3,
+    "worst": 85.1,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 13,
-    "gpuMsPerFrame": 51.2,
+    "cpuMsPerFrame": 14.7,
+    "gpuMsPerFrame": 39.3,
     "gpuParts": {
       "drawsMs": 0.41,
       "trianglesMs": 1.25,
-      "shadingMs": 49.53,
+      "shadingMs": 37.61,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 97,
-    "windowSec": 18.4,
-    "cloudFps": 5.3,
+    "frames": 209,
+    "windowSec": 19.4,
+    "cloudFps": 10.8,
     "drawsPerFrame": 40,
     "trisPerFrame": 170734,
     "canvasPixels": 230061,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 4.62,
-    "shadingCostPerPixel": 20.07,
-    "cloudGpuMsPerFrame": 586.1,
-    "cloudMainMsPerFrame": 15.1
+    "shadingRefMpPerFrame": 3.51,
+    "shadingCostPerPixel": 15.24,
+    "cloudGpuMsPerFrame": 277,
+    "cloudMainMsPerFrame": 13.6
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervmee2he",
     "coefficients": {
-      "msPerRefMP": 110.8646,
-      "msPerMTri": 428.125,
-      "msPerDraw": 0.0281,
-      "msPerUploadMB": 0.625
+      "msPerRefMP": 66.7572,
+      "msPerMTri": 246.875,
+      "msPerDraw": 0.0219,
+      "msPerUploadMB": 0.3711
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "phone",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/phone",
-  "at": "2026-12-25T07:32:52.082Z"
+  "at": "2026-12-25T15:06:27.627Z"
 }
