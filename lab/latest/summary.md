@@ -1,14 +1,14 @@
-# Lab 2026-12-27T14:45:05.322Z
-commit 33dbf51f92577b6efa4d77d23dc68b13a96997e6 | https://cozy-isle.vercel.app
+# Lab 2026-12-27T19:12:43.866Z
+commit 695d6f8ff62d91f2375c58b21eafdae0ba974fa8 | https://cozy-isle.vercel.app
 
-## phone (low) ready in 9513 ms
+## phone (low) ready in 8491 ms
 - drawCalls: 45 / 150 PASS
 - triangles: 220194 / 250000 PASS
 - canvasPixels: 229792 / 329600 PASS
 - programs: 6 / 60 PASS
 - errors: 0 / 0 
 
-## laptop (medium) ready in 8778 ms
+## laptop (medium) ready in 8433 ms
 - drawCalls: 46 / 250 PASS
 - triangles: 450856 / 500000 PASS
 - canvasPixels: 723350 / 853750 PASS
