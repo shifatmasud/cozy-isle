@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-11T06:34:15.911Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 39.5,
-    "likely": 23.7,
-    "worst": 10.7,
+    "best": 32.4,
+    "likely": 19.4,
+    "worst": 9.6,
     "capHz": 60
   },
   "frameMs": {
-    "best": 25.3,
-    "likely": 42.2,
-    "worst": 93.6,
+    "best": 30.9,
+    "likely": 51.4,
+    "worst": 103.6,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 17.5,
-    "gpuMsPerFrame": 42.2,
+    "cpuMsPerFrame": 12.9,
+    "gpuMsPerFrame": 51.4,
     "gpuParts": {
       "drawsMs": 0.41,
       "trianglesMs": 1.25,
-      "shadingMs": 40.52,
+      "shadingMs": 49.79,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 184,
-    "windowSec": 18.4,
-    "cloudFps": 10,
+    "frames": 97,
+    "windowSec": 18.3,
+    "cloudFps": 5.3,
     "drawsPerFrame": 40,
     "trisPerFrame": 170734,
     "canvasPixels": 230061,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 3.78,
-    "shadingCostPerPixel": 16.42,
-    "cloudGpuMsPerFrame": 300.7,
-    "cloudMainMsPerFrame": 17.8
+    "shadingRefMpPerFrame": 4.64,
+    "shadingCostPerPixel": 20.17,
+    "cloudGpuMsPerFrame": 589.3,
+    "cloudMainMsPerFrame": 14.2
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervmee2he",
     "coefficients": {
-      "msPerRefMP": 67.6513,
-      "msPerMTri": 259.375,
-      "msPerDraw": 0.0234,
-      "msPerUploadMB": 0.3906
+      "msPerRefMP": 110.8646,
+      "msPerMTri": 431.25,
+      "msPerDraw": 0.0289,
+      "msPerUploadMB": 0.6055
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "phone",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/phone",
-  "at": "2026-12-28T10:21:05.972Z"
+  "at": "2026-12-28T20:57:31.636Z"
 }
