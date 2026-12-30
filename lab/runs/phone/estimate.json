@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-11T06:34:15.911Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 40.1,
-    "likely": 24.1,
-    "worst": 10.4,
+    "best": 37.3,
+    "likely": 22.4,
+    "worst": 11,
     "capHz": 60
   },
   "frameMs": {
-    "best": 24.9,
-    "likely": 41.5,
-    "worst": 96,
+    "best": 26.8,
+    "likely": 44.7,
+    "worst": 91.1,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 20.3,
-    "gpuMsPerFrame": 41.5,
+    "cpuMsPerFrame": 12.1,
+    "gpuMsPerFrame": 44.7,
     "gpuParts": {
       "drawsMs": 0.41,
       "trianglesMs": 1.25,
-      "shadingMs": 39.87,
+      "shadingMs": 43.05,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 182,
-    "windowSec": 18.5,
-    "cloudFps": 9.9,
+    "frames": 106,
+    "windowSec": 18.3,
+    "cloudFps": 5.8,
     "drawsPerFrame": 40,
     "trisPerFrame": 170734,
     "canvasPixels": 230061,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 3.72,
-    "shadingCostPerPixel": 16.15,
-    "cloudGpuMsPerFrame": 303,
-    "cloudMainMsPerFrame": 20.3
+    "shadingRefMpPerFrame": 4.01,
+    "shadingCostPerPixel": 17.44,
+    "cloudGpuMsPerFrame": 538.3,
+    "cloudMainMsPerFrame": 13.1
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervmee2he",
     "coefficients": {
-      "msPerRefMP": 69.1414,
-      "msPerMTri": 264.0625,
-      "msPerDraw": 0.0234,
-      "msPerUploadMB": 0.4492
+      "msPerRefMP": 115.633,
+      "msPerMTri": 428.125,
+      "msPerDraw": 0.0305,
+      "msPerUploadMB": 0.625
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "phone",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/phone",
-  "at": "2026-12-30T14:43:25.590Z"
+  "at": "2026-12-30T20:58:39.690Z"
 }
