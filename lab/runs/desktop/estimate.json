@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 34.9,
-    "likely": 20.9,
-    "worst": 10.2,
+    "best": 38,
+    "likely": 22.8,
+    "worst": 9.2,
     "capHz": 60
   },
   "frameMs": {
-    "best": 28.7,
-    "likely": 47.8,
-    "worst": 98.4,
+    "best": 26.3,
+    "likely": 43.8,
+    "worst": 108.7,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 13.7,
-    "gpuMsPerFrame": 47.8,
+    "cpuMsPerFrame": 27.3,
+    "gpuMsPerFrame": 43.8,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 41.45,
+      "shadingMs": 37.5,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 39,
-    "windowSec": 19.3,
-    "cloudFps": 2,
+    "frames": 67,
+    "windowSec": 18.5,
+    "cloudFps": 3.6,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 12.36,
-    "shadingCostPerPixel": 17.61,
-    "cloudGpuMsPerFrame": 1575.9,
-    "cloudMainMsPerFrame": 14.2
+    "shadingRefMpPerFrame": 11.18,
+    "shadingCostPerPixel": 15.93,
+    "cloudGpuMsPerFrame": 847.2,
+    "cloudMainMsPerFrame": 27.7
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
     "host": "runnervmee2he",
     "coefficients": {
-      "msPerRefMP": 115.633,
-      "msPerMTri": 428.125,
-      "msPerDraw": 0.0305,
-      "msPerUploadMB": 0.625
+      "msPerRefMP": 67.6513,
+      "msPerMTri": 264.0625,
+      "msPerDraw": 0.0242,
+      "msPerUploadMB": 0.4297
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-30T20:59:52.755Z"
+  "at": "2026-12-31T01:31:21.593Z"
 }
