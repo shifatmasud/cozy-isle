@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 42.7,
-    "likely": 25.6,
-    "worst": 11.6,
+    "best": 29.7,
+    "likely": 17.8,
+    "worst": 8.9,
     "capHz": 60
   },
   "frameMs": {
-    "best": 23.4,
-    "likely": 39.1,
-    "worst": 86,
+    "best": 33.7,
+    "likely": 56.1,
+    "worst": 112.8,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 15.7,
-    "gpuMsPerFrame": 39.1,
+    "cpuMsPerFrame": 13.9,
+    "gpuMsPerFrame": 56.1,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 32.72,
+      "shadingMs": 49.78,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 57,
+    "frames": 32,
     "windowSec": 18.3,
-    "cloudFps": 3.1,
+    "cloudFps": 1.7,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 9.76,
-    "shadingCostPerPixel": 13.9,
-    "cloudGpuMsPerFrame": 1009.3,
-    "cloudMainMsPerFrame": 15.8
+    "shadingRefMpPerFrame": 14.85,
+    "shadingCostPerPixel": 21.15,
+    "cloudGpuMsPerFrame": 1783.4,
+    "cloudMainMsPerFrame": 14.2
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
-    "host": "ip-10-0-129-49",
+    "host": "runnervmtxfie",
     "coefficients": {
-      "msPerRefMP": 88.8109,
-      "msPerMTri": 415.625,
-      "msPerDraw": 0.0398,
-      "msPerUploadMB": 0.3711
+      "msPerRefMP": 110.2686,
+      "msPerMTri": 428.125,
+      "msPerDraw": 0.0281,
+      "msPerUploadMB": 0.5859
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2026-12-31T08:23:02.216Z"
+  "at": "2026-12-31T16:35:41.803Z"
 }
