@@ -5,25 +5,25 @@
   "gpuCostSource": "measured on the device (2026-12-05T00:36:25.703Z)",
   "cpuSource": "calibrated CPU slowdown",
   "fps": {
-    "best": 43.7,
-    "likely": 26.2,
-    "worst": 10.2,
+    "best": 42.6,
+    "likely": 25.5,
+    "worst": 12,
     "capHz": 60
   },
   "frameMs": {
-    "best": 22.9,
-    "likely": 38.2,
-    "worst": 98.3,
+    "best": 23.5,
+    "likely": 39.1,
+    "worst": 83.1,
     "vsyncMs": 16.7
   },
   "bottleneck": "GPU",
   "device": {
-    "cpuMsPerFrame": 26.7,
-    "gpuMsPerFrame": 38.2,
+    "cpuMsPerFrame": 13.2,
+    "gpuMsPerFrame": 39.1,
     "gpuParts": {
       "drawsMs": 1,
       "trianglesMs": 5.34,
-      "shadingMs": 31.84,
+      "shadingMs": 32.81,
       "uploadsMs": 0
     },
     "cpuBand": [
@@ -37,26 +37,26 @@
   },
   "workload": {
     "phase": "steady",
-    "frames": 60,
-    "windowSec": 18.9,
-    "cloudFps": 3.2,
+    "frames": 40,
+    "windowSec": 19.3,
+    "cloudFps": 2.1,
     "drawsPerFrame": 40,
     "trisPerFrame": 339228,
     "canvasPixels": 702000,
     "uploadMbPerFrame": 0,
-    "shadingRefMpPerFrame": 9.5,
-    "shadingCostPerPixel": 13.53,
-    "cloudGpuMsPerFrame": 983.8,
-    "cloudMainMsPerFrame": 25.6
+    "shadingRefMpPerFrame": 9.78,
+    "shadingCostPerPixel": 13.94,
+    "cloudGpuMsPerFrame": 1525.8,
+    "cloudMainMsPerFrame": 13.5
   },
   "cloud": {
     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
-    "host": "ip-10-0-142-196",
+    "host": "runnervmtxfie",
     "coefficients": {
-      "msPerRefMP": 88.8109,
-      "msPerMTri": 409.375,
-      "msPerDraw": 0.0406,
-      "msPerUploadMB": 0.3516
+      "msPerRefMP": 137.0907,
+      "msPerMTri": 537.5,
+      "msPerDraw": 0.0516,
+      "msPerUploadMB": 0.5859
     }
   },
   "deviceCoefficients": {
@@ -69,5 +69,5 @@
   "url": "https://cozy-isle.vercel.app/?lab=1",
   "deviceId": "desktop",
   "run": "../../home/runner/work/cozy-isle/cozy-isle/lab/runs/desktop",
-  "at": "2027-01-01T23:53:59.436Z"
+  "at": "2027-01-02T03:48:54.983Z"
 }
